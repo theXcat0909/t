@@ -5,5 +5,14 @@
         "peerAddresses": [
             "transmission:51413"
         ]
+    },
+    "security": {
+        "frontendEnabled": true,
+        "apiEnabled": true,
+        "apiKey": "demo-key-12345",
+        "streamApi": {
+            "maxAge": "6h"
+        },
+        "rpm": 300
     }
 }
